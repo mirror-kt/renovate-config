@@ -1,0 +1,6 @@
+# いずれも未ビルドで renovate-config-validator は動作する（re2 は RegExp に fallback）ため、build script は実行しない
+allowBuilds:
+  core-js-pure: false
+  dtrace-provider: false
+  protobufjs: false
+  re2: false
