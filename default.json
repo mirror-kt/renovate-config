@@ -18,6 +18,13 @@
                 "patch"
             ],
             "automerge": true
+        },
+        {
+            "description": "Group Changesets packages",
+            "matchPackageNames": [
+                "@changesets/**"
+            ],
+            "groupName": "changesets"
         }
     ],
     "lockFileMaintenance": {
